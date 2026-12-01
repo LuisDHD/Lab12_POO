@@ -26,3 +26,9 @@ print(encontrado.mostrar_info())
 
 no_existe = mi_biblioteca.buscar_por_titulo("Don Quijote")
 print(no_existe)
+
+from biblioteca import Libro, Biblioteca
+
+def test_busqueda_inexistente():
+    b = Biblioteca()
+    assert b. buscar_por_titulo("X") is None
